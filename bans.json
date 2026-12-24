@@ -1,0 +1,856 @@
+{
+ "schema": 1,
+ "updatedAt": "2026-12-24",
+ "sources": {
+  "icn": {
+   "ko": "인천국제공항",
+   "en": "Incheon Airport",
+   "url": "https://www.airport.kr/ap_ko/905/subview.do",
+   "kind": "live"
+  },
+  "krpb": {
+   "ko": "국토교통부 보조배터리",
+   "en": "MOLIT power banks",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+   "kind": "fixed"
+  },
+  "krshelf": {
+   "ko": "국토교통부 선반 보관",
+   "en": "MOLIT overhead bins",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148940158",
+   "kind": "fixed"
+  },
+  "krbag": {
+   "ko": "대한민국 정책브리핑",
+   "en": "Korea Policy Briefing",
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148964848",
+   "kind": "fixed"
+  },
+  "krnail": {
+   "ko": "국토교통부 손톱깎이",
+   "en": "MOLIT nail clippers",
+   "url": "https://www.korea.kr/news/interviewView.do?newsId=148769202",
+   "kind": "fixed"
+  },
+  "aqs": {
+   "ko": "일본 동물검역소",
+   "en": "Japan Animal Quarantine Service",
+   "url": "https://www.maff.go.jp/aqs/languages/bring_meat_kr.html",
+   "kind": "live"
+  },
+  "pps": {
+   "ko": "일본 식물방역소",
+   "en": "Japan Plant Protection Station",
+   "url": "https://www.maff.go.jp/pps/j/pqaqinfo_kr.html",
+   "kind": "live"
+  },
+  "mhlw": {
+   "ko": "일본 후생노동성 의약품",
+   "en": "Japan MHLW medicines",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html",
+   "kind": "live"
+  },
+  "pseudo": {
+   "ko": "일본 후생노동성 감기약",
+   "en": "Japan MHLW cold medicine",
+   "url": "https://kouseikyoku.mhlw.go.jp/chugokushikoku/gyomu/bu_ka/iji/documents/qa.pdf",
+   "kind": "live"
+  },
+  "eliq": {
+   "ko": "일본 후생노동성 전자담배",
+   "en": "Japan MHLW vapes",
+   "url": "https://www.mhlw.go.jp/content/001601120.pdf",
+   "kind": "fixed"
+  },
+  "cnlighter": {
+   "ko": "중국 민용항공국(중국정부망)",
+   "en": "CAAC via gov.cn",
+   "url": "https://www.gov.cn/foot/site1/20150911/55121441952810460.pdf",
+   "kind": "fixed"
+  },
+  "cn3c": {
+   "ko": "중국 민용항공국(상하이시 정부)",
+   "en": "CAAC via Shanghai government",
+   "url": "https://jtw.sh.gov.cn/xwfb2/20250627/3a7db2651d414027a530d4fa2a46a5f2.html",
+   "kind": "fixed"
+  },
+  "cnmeat": {
+   "ko": "상하이 해관(상하이시 정부)",
+   "en": "Shanghai Customs via Shanghai government",
+   "url": "https://english.shanghai.gov.cn/en-ImmigrationCustoms/20241120/c3a5f1e4d3444229a8bbf9659bd50e31.html",
+   "kind": "fixed"
+  },
+  "cnbook": {
+   "ko": "중국 해관총서(중국정부망)",
+   "en": "China Customs via gov.cn",
+   "url": "https://www.gov.cn/zhengce/1993-02/26/content_5723395.htm",
+   "kind": "fixed"
+  },
+  "cndrone": {
+   "ko": "중국 교통운수부(중국정부망)",
+   "en": "China MOT via gov.cn",
+   "url": "https://www.gov.cn/gongbao/2024/issue_11246/202403/content_6941841.html",
+   "kind": "fixed"
+  },
+  "taco": {
+   "ko": "홍콩 위생서",
+   "en": "Hong Kong Department of Health",
+   "url": "https://www.taco.gov.hk/t/english/legislation/legislation_asp.html",
+   "kind": "live"
+  },
+  "hkduty": {
+   "ko": "홍콩 세관 담배",
+   "en": "Hong Kong Customs tobacco",
+   "url": "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/duty-free-concessions/index.html",
+   "kind": "live"
+  },
+  "hkcash": {
+   "ko": "홍콩 세관 현금",
+   "en": "Hong Kong Customs cash",
+   "url": "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/faqs/index.html",
+   "kind": "live"
+  },
+  "hkarms": {
+   "ko": "홍콩 경찰",
+   "en": "Hong Kong Police",
+   "url": "https://www.police.gov.hk/ppp_en/11_useful_info/licences/arms_faq.html",
+   "kind": "live"
+  },
+  "hkgas": {
+   "ko": "홍콩 정부",
+   "en": "Hong Kong government",
+   "url": "https://www.info.gov.hk/gia/general/200203/27/0327139.htm",
+   "kind": "fixed"
+  },
+  "movape": {
+   "ko": "마카오 위생국",
+   "en": "Macao Health Bureau",
+   "url": "https://www.gov.mo/zh-hant/news/1276602/",
+   "kind": "fixed"
+  },
+  "mocash": {
+   "ko": "마카오 정부 관광국",
+   "en": "Macao Government Tourism Office",
+   "url": "https://www.macaotourism.gov.mo/en/travelessential/before-you-travel/entry-requirements?tab=customs",
+   "kind": "live"
+  },
+  "vnvape": {
+   "ko": "베트남 정부 전자담배",
+   "en": "Vietnam government e-cigarettes",
+   "url": "https://xaydungchinhsach.chinhphu.vn/cam-san-xuat-kinh-doanh-nhap-khau-chua-chap-van-chuyen-su-dung-thuoc-la-dien-tu-thuoc-la-nung-nong-tu-nam-2025-119241214164955394.htm",
+   "kind": "fixed"
+  },
+  "vndrone": {
+   "ko": "베트남 국회 법률 49/2024",
+   "en": "Vietnam Law 49/2024",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat49.pdf",
+   "kind": "fixed"
+  },
+  "vncash": {
+   "ko": "베트남 정부 현금",
+   "en": "Vietnam government cash",
+   "url": "https://xaydungchinhsach.chinhphu.vn/muc-phat-voi-nguoi-xuat-nhap-canh-khong-khai-khai-sai-so-tien-mat-vang-mang-theo-vuot-muc-quy-dinh-119260520111349618.htm",
+   "kind": "fixed"
+  },
+  "thvape": {
+   "ko": "태국 정부 전자담배",
+   "en": "Thailand government e-cigarettes",
+   "url": "https://thailand.go.th/issue-focus-detail/009_130",
+   "kind": "live"
+  },
+  "thcig": {
+   "ko": "태국 정부 담배",
+   "en": "Thailand government cigarettes",
+   "url": "https://thailand.go.th/event-detail/002_016",
+   "kind": "live"
+  },
+  "thcash": {
+   "ko": "태국 정부 현금",
+   "en": "Thailand government cash",
+   "url": "https://thailand.go.th/public/issue-focus-detail/009-010",
+   "kind": "live"
+  },
+  "phmed": {
+   "ko": "필리핀 관세청 약",
+   "en": "Philippine Customs medicines",
+   "url": "https://customs.gov.ph/wp-content/uploads/2023/02/Memorandum-Importation-of-FDA-DOH-Regulated-Products-For-Personal-Use.pdf",
+   "kind": "fixed"
+  },
+  "phmeat": {
+   "ko": "필리핀 외교부",
+   "en": "Philippine Department of Foreign Affairs",
+   "url": "https://kuwaitpe.dfa.gov.ph/newsroom/passenger-guidelines",
+   "kind": "fixed"
+  },
+  "phcash": {
+   "ko": "필리핀 관세청 현금",
+   "en": "Philippine Customs cash",
+   "url": "https://customs.gov.ph/foreign-currency/",
+   "kind": "live"
+  }
+ },
+ "rules": [
+  {
+   "id": "domestic.battery",
+   "zone": "domestic",
+   "ko": "보조배터리 — 위탁 ❌ 기내로만, 1인당 2개까지 (기내 충전·사용 금지, 선반 보관 금지)",
+   "en": "Power bank — cabin only, 2 per person (no charging or use onboard, not in overhead bins)",
+   "evidence": [
+    {
+     "source": "icn",
+     "quotes": [
+      "1인당 최대 2개까지"
+     ]
+    },
+    {
+     "source": "krpb",
+     "quotes": [
+      "기내에서는 충전과 사용을 전면 금지"
+     ]
+    },
+    {
+     "source": "krshelf",
+     "quotes": [
+      "기내선반 보관 금지"
+     ]
+    }
+   ],
+   "watch": [
+    "보조배터리"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "domestic.knife",
+   "zone": "domestic",
+   "ko": "칼(커터칼·맥가이버칼)·날 6cm 넘는 가위 — 기내 ❌ 위탁으로 (손톱깎이는 기내 OK)",
+   "en": "Knives, box cutters & scissors over 6cm — checked bags only (nail clippers are fine)",
+   "evidence": [
+    {
+     "source": "krbag",
+     "quotes": [
+      "맥가이버 칼",
+      "가위(날 길이 6cm 초과)"
+     ]
+    },
+    {
+     "source": "icn",
+     "quotes": [
+      "창·도검류"
+     ]
+    },
+    {
+     "source": "krnail",
+     "quotes": [
+      "손톱깎이"
+     ]
+    }
+   ],
+   "watch": [
+    "도검류"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "domestic.lighter",
+   "zone": "domestic",
+   "ko": "라이터 — 1개만, 몸에 지니고 타요 (위탁 ❌)",
+   "en": "Lighter — one only (1), carried on you, never checked",
+   "evidence": [
+    {
+     "source": "krbag",
+     "quotes": [
+      "휴대용 라이터(1인당 1개만!)"
+     ]
+    }
+   ],
+   "watch": [
+    "라이터"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "domestic.liquid",
+   "zone": "domestic",
+   "ko": "액체는 국내선에선 100ml 제한이 없어요",
+   "en": "No 100ml liquid limit on domestic flights",
+   "evidence": [
+    {
+     "source": "icn",
+     "quotes": [
+      "개별 용기당 100ml 이하",
+      "국내선은 제한없음"
+     ]
+    }
+   ],
+   "watch": [
+    "국내선"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "japan.meat",
+   "zone": "japan",
+   "ko": "육포·햄·소시지 — 검역증명서 없는 육류는 전부 ❌ (최대 징역 3년·벌금 300만 엔)",
+   "en": "Jerky, ham, sausage — meat without a quarantine certificate is banned (up to 3 yrs / ¥3M fine)",
+   "evidence": [
+    {
+     "source": "aqs",
+     "quotes": [
+      "육포, 햄, 소시지",
+      "3년 이하의 구금형 또는 300만엔 이하의 벌금"
+     ]
+    }
+   ],
+   "watch": [
+    "벌금",
+    "육포"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "japan.fruit",
+   "zone": "japan",
+   "ko": "생과일·채소 — 거의 다 ❌ (최대 징역 3년·벌금 300만 엔)",
+   "en": "Fresh fruit & vegetables — most are banned (up to 3 yrs / ¥3M fine)",
+   "evidence": [
+    {
+     "source": "pps",
+     "quotes": [
+      "대부분의 과일・채소 등은 반입이 금지되어 있습니다",
+      "3년 이하의 징역 또는 300만 엔 이하"
+     ]
+    }
+   ],
+   "watch": [
+    "금지",
+    "벌금"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "japan.medicine",
+   "zone": "japan",
+   "ko": "슈도에페드린 10% 넘는 감기약(액티피드 등) ❌ · 처방약은 1개월분, 일반약은 2개월분까지",
+   "en": "Cold medicine with over 10% pseudoephedrine is banned · prescription drugs up to 1 month, others up to 2 months",
+   "evidence": [
+    {
+     "source": "pseudo",
+     "quotes": [
+      "more than 10 % of Pseudoephedrine"
+     ]
+    },
+    {
+     "source": "mhlw",
+     "quotes": [
+      "Up to 1 month supply",
+      "Up to 2 month supply"
+     ]
+    }
+   ],
+   "watch": [
+    "month supply",
+    "Pseudoephedrine"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "japan.eliquid",
+   "zone": "japan",
+   "ko": "전자담배는 액상 120ml, 카트리지 60개까지만",
+   "en": "Vapes: up to 120ml of liquid or 60 cartridges",
+   "evidence": [
+    {
+     "source": "eliq",
+     "quotes": [
+      "カートリッジの場合は 60 個、リキッドの場合は 120ml"
+     ]
+    }
+   ],
+   "watch": [
+    "リキッドの場合"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "mainland.lighter",
+   "zone": "mainland",
+   "ko": "라이터·성냥 — 중국 공항은 기내·위탁 다 ❌ (귀국편에서도 못 가져가요)",
+   "en": "Lighters & matches — banned at Chinese airports, cabin and checked (your return flight too)",
+   "evidence": [
+    {
+     "source": "cnlighter",
+     "quotes": [
+      "旅客不得随身携带或在手提行李、托运行李中运输打火机火柴"
+     ]
+    }
+   ],
+   "watch": [
+    "打火机"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "mainland.powerbank",
+   "zone": "mainland",
+   "ko": "3C(CCC) 표시 없는 보조배터리 — 중국 국내선에 못 들고 타요 (한국 제품은 표시부터 확인)",
+   "en": "Power banks without the 3C (CCC) mark — not allowed on domestic flights in China (check yours)",
+   "evidence": [
+    {
+     "source": "cn3c",
+     "quotes": [
+      "自6月28日起禁止旅客携带没有3C标识",
+      "乘坐境内航班"
+     ]
+    }
+   ],
+   "watch": [
+    "充电宝"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "mainland.meat",
+   "zone": "mainland",
+   "ko": "육류·생과일·채소 ❌ — 검역 반입 금지",
+   "en": "Meat, fresh fruit and vegetables — banned by quarantine",
+   "evidence": [
+    {
+     "source": "cnmeat",
+     "quotes": [
+      "fresh fruits and vegetables are prohibited from being carried or sent into the country",
+      "(Raw or cooked) meat (including offal) and its products"
+     ]
+    }
+   ],
+   "watch": [
+    "prohibited"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "mainland.book",
+   "zone": "mainland",
+   "ko": "중국 정치·문화에 해롭다고 보는 책·인쇄물·영상 ❌",
+   "en": "Books, prints or videos deemed harmful to Chinese politics or culture — banned",
+   "evidence": [
+    {
+     "source": "cnbook",
+     "quotes": [
+      "对中国政治、经济、文化、道德有害的印刷品"
+     ]
+    }
+   ],
+   "watch": [
+    "印刷品"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "mainland.drone",
+   "zone": "mainland",
+   "ko": "드론 — 중국에서 날리려면 실명 등록이 필요해요",
+   "en": "Drones need real-name registration to fly in China",
+   "evidence": [
+    {
+     "source": "cndrone",
+     "quotes": [
+      "应当依照本章规定进行实名登记"
+     ]
+    }
+   ],
+   "watch": [
+    "实名登记"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "hongkong.vape",
+   "zone": "hongkong",
+   "ko": "전자담배·가열담배 — 반입 ❌ (최대 징역 7년), 공공장소에서 갖고만 있어도 벌금 3,000 HKD",
+   "en": "E-cigarettes & heated tobacco — import banned (up to 7 yrs); HK$3,000 fine just for having one in public",
+   "evidence": [
+    {
+     "source": "taco",
+     "quotes": [
+      "imprisonment for 7 years",
+      "no person may possess a specified alternative smoking product in a public place",
+      "$3,000"
+     ]
+    }
+   ],
+   "watch": [
+    "alternative smoking product"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "hongkong.cigarette",
+   "zone": "hongkong",
+   "ko": "일반 담배는 19개비까지만 면세",
+   "en": "Only 19 cigarettes duty-free",
+   "evidence": [
+    {
+     "source": "hkduty",
+     "quotes": [
+      "19 cigarettes"
+     ]
+    }
+   ],
+   "watch": [
+    "cigarettes"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "hongkong.defense",
+   "zone": "hongkong",
+   "ko": "전기충격기·최루 스프레이 ❌ — 무기로 봐요 (최대 징역 14년)",
+   "en": "Stun guns & tear gas sprays count as weapons (up to 14 yrs)",
+   "evidence": [
+    {
+     "source": "hkarms",
+     "quotes": [
+      "stunning device is defined as arms",
+      "imprisonment for 14 years"
+     ]
+    },
+    {
+     "source": "hkgas",
+     "quotes": [
+      "tear gas aerosols without a licence"
+     ]
+    }
+   ],
+   "watch": [
+    "stunning device"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "hongkong.cash",
+   "zone": "hongkong",
+   "ko": "현금 12만 HKD 넘으면 신고",
+   "en": "Declare cash over HK$120,000",
+   "evidence": [
+    {
+     "source": "hkcash",
+     "quotes": [
+      "more than HKD120,000"
+     ]
+    }
+   ],
+   "watch": [
+    "120,000"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "macau.vape",
+   "zone": "macau",
+   "ko": "전자담배 ❌ — 갖고 들어오거나 나가면 벌금 4,000 MOP",
+   "en": "E-cigarettes — MOP 4,000 fine for carrying one in or out",
+   "evidence": [
+    {
+     "source": "movape",
+     "quotes": [
+      "攜帶電子煙出入境澳門的罰款金額由現時4,000澳門元調升至10,000澳門元"
+     ]
+    }
+   ],
+   "until": "2026-12-31",
+   "watch": [
+    "罰款"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "macau.vape-2027",
+   "zone": "macau",
+   "ko": "전자담배 ❌ — 갖고 들어오거나 나가면 벌금 10,000 MOP",
+   "en": "E-cigarettes — MOP 10,000 fine for carrying one in or out",
+   "evidence": [
+    {
+     "source": "movape",
+     "quotes": [
+      "自2027年1月1日起，攜帶電子煙出入境澳門的罰款金額由現時4,000澳門元調升至10,000澳門元"
+     ]
+    }
+   ],
+   "from": "2027-01-01",
+   "until": "2027-06-30",
+   "watch": [
+    "罰款"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "macau.vape-2027-07",
+   "zone": "macau",
+   "ko": "전자담배 ❌ — 갖고 들어오거나 나가면 벌금 10,000 MOP, 밖에서 갖고만 있어도 1,500 MOP",
+   "en": "E-cigarettes — MOP 10,000 fine for carrying one in or out, MOP 1,500 just for having one in public",
+   "evidence": [
+    {
+     "source": "movape",
+     "quotes": [
+      "調升至10,000澳門元",
+      "自2027年7月1日起，任何人（包括居民及旅客）在居所以外地點消費或管有電子煙，可被科處1,500澳門元罰款"
+     ]
+    }
+   ],
+   "from": "2027-07-01",
+   "watch": [
+    "罰款"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "macau.cash",
+   "zone": "macau",
+   "ko": "현금 12만 MOP 이상이면 신고",
+   "en": "Declare cash of MOP 120,000 or more",
+   "evidence": [
+    {
+     "source": "mocash",
+     "quotes": [
+      "MOP 120,000.00"
+     ]
+    }
+   ],
+   "watch": [
+    "120,000"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "vietnam.vape",
+   "zone": "vietnam",
+   "ko": "전자담배·가열담배 ❌ — 반입·운반·사용 모두 금지",
+   "en": "E-cigarettes & heated tobacco — importing, carrying and using are all banned",
+   "evidence": [
+    {
+     "source": "vnvape",
+     "quotes": [
+      "cấm sản xuất, kinh doanh, nhập khẩu, chứa chấp, vận chuyển, sử dụng thuốc lá điện tử, thuốc lá nung nóng"
+     ]
+    }
+   ],
+   "watch": [
+    "thuốc lá điện tử"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "vietnam.drone",
+   "zone": "vietnam",
+   "ko": "드론 — 수입 허가 없이는 못 가져가요",
+   "en": "Drones — not allowed in without an import permit",
+   "evidence": [
+    {
+     "source": "vndrone",
+     "quotes": [
+      "cấp phép nhập khẩu"
+     ]
+    }
+   ],
+   "watch": [
+    "cấp phép nhập khẩu"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "vietnam.cash",
+   "zone": "vietnam",
+   "ko": "현금 5,000달러(또는 1,500만 동) 넘으면 신고",
+   "en": "Declare cash over USD 5,000 (or 15M VND)",
+   "evidence": [
+    {
+     "source": "vncash",
+     "quotes": [
+      "5.000 USD",
+      "15 triệu đồng"
+     ]
+    }
+   ],
+   "watch": [
+    "5.000 USD"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "thailand.vape",
+   "zone": "thailand",
+   "ko": "전자담배 ❌ — 들여오면 최대 징역 10년, 받거나 숨겨 줘도 처벌돼요",
+   "en": "E-cigarettes — up to 10 yrs in prison for importing; receiving or hiding one is punished too",
+   "evidence": [
+    {
+     "source": "thvape",
+     "quotes": [
+      "Electric and electronic cigarettes are illegal in Thailand",
+      "imprisonment for not more than 10 years"
+     ]
+    }
+   ],
+   "watch": [
+    "imprisonment"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "thailand.cigarette",
+   "zone": "thailand",
+   "ko": "담배는 200개비(1보루)까지만",
+   "en": "Cigarettes — 200 sticks (1 carton) max",
+   "evidence": [
+    {
+     "source": "thcig",
+     "quotes": [
+      "No more than 200 cigarettes"
+     ]
+    }
+   ],
+   "watch": [
+    "cigarettes"
+   ],
+   "plain": [
+    "1"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "thailand.cash",
+   "zone": "thailand",
+   "ko": "외화 2만 달러 넘으면 신고",
+   "en": "Declare foreign cash over USD 20,000",
+   "evidence": [
+    {
+     "source": "thcash",
+     "quotes": [
+      "exceeds USD 20,000"
+     ]
+    }
+   ],
+   "watch": [
+    "USD"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "philippines.medicine",
+   "zone": "philippines",
+   "ko": "처방약은 처방전과 같이, 처방전에 적힌 양까지만",
+   "en": "Prescription drugs — bring the prescription, and only the amount written on it",
+   "evidence": [
+    {
+     "source": "phmed",
+     "quotes": [
+      "quantity or volume specified in the prescription"
+     ]
+    }
+   ],
+   "watch": [
+    "prescription"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "philippines.meat",
+   "zone": "philippines",
+   "ko": "육류·생과일 — 검역 허가 없이 ❌",
+   "en": "Meat and fresh fruit — not allowed without a quarantine permit",
+   "evidence": [
+    {
+     "source": "phmeat",
+     "quotes": [
+      "regulated by Bureau of Animal Industry (BAI)",
+      "regulated by Bureau of Plant Industry (BPI)"
+     ]
+    }
+   ],
+   "watch": [
+    "regulated by"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  },
+  {
+   "id": "philippines.cash",
+   "zone": "philippines",
+   "ko": "페소는 5만까지만 (넘으면 허가 필요) · 외화는 1만 달러 넘으면 신고",
+   "en": "Max 50,000 pesos without a permit · declare foreign cash over USD 10,000",
+   "evidence": [
+    {
+     "source": "phcash",
+     "quotes": [
+      "USD 10,000.00",
+      "PHP 50,000.00"
+     ]
+    }
+   ],
+   "watch": [
+    "10,000",
+    "50,000"
+   ],
+   "status": "ok",
+   "checkedAt": "2026-12-24",
+   "readAt": "2026-12-24"
+  }
+ ]
+}
