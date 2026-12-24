@@ -1,0 +1,42 @@
+{
+ "fails": {
+  "phcash": {
+   "since": "2026-12-24",
+   "told": false,
+   "error": "HTTP 403"
+  },
+  "phmed": {
+   "since": "2026-12-24",
+   "told": false,
+   "error": "HTTP 403"
+  },
+  "phmeat": {
+   "since": "2026-12-24",
+   "told": false,
+   "error": "HTTP 403"
+  },
+  "krshelf": {
+   "since": "2026-12-24",
+   "told": false,
+   "error": "UND_ERR_SOCKET"
+  }
+ },
+ "lines": {
+  "domestic.battery|icn": "03344902d222c4a4",
+  "domestic.knife|icn": "ac48234febe55352",
+  "domestic.liquid|icn": "ce6f07efc9b4ceb1",
+  "japan.meat|aqs": "66bd884df2238499",
+  "japan.fruit|pps": "8dc74fa4d1c73289",
+  "japan.medicine|pseudo": "dfddadc273e0c2d0",
+  "japan.medicine|mhlw": "7383e430d58af8eb",
+  "hongkong.vape|taco": "3db1d75ab5da2125",
+  "hongkong.cigarette|hkduty": "3c72a00ae6fd66b0",
+  "hongkong.defense|hkarms": "352e24159297e735",
+  "hongkong.cash|hkcash": "ab05ffb838572f70",
+  "macau.cash|mocash": "3bd45e840f0a948f",
+  "thailand.vape|thvape": "5c8071b0319ad460",
+  "thailand.cigarette|thcig": "1af9ac44f4eae343",
+  "thailand.cash|thcash": "d08b771aebe074d4"
+ },
+ "open": {}
+}
