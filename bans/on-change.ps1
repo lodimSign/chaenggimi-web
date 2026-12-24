@@ -1,14 +1,15 @@
-# 노트북 작업 스케줄러용. 읽을 것이 없으면 AI 를 부르지 않고 끝난다 (토큰 0).
+﻿# 노트북 작업 스케줄러용. 읽을 것이 없으면 AI 를 부르지 않고 끝난다 (토큰 0).
 param([Parameter(Mandatory)] [string] $Repo)  # chaenggimi-web 을 받아 둔 폴더. 이 일에만 쓰는 폴더여야 한다
 $ErrorActionPreference = 'Stop'
-$env:PYTHONUTF8 = '1'; [Console]::OutputEncoding = [Text.Encoding]::UTF8
+# 한글을 그대로 주고받는다. 이 파일도 BOM 이 있어야 Windows PowerShell 5.1 이 한글을 읽는다.
+$OutputEncoding = [Console]::OutputEncoding = New-Object Text.UTF8Encoding $false
 function Must([string] $what) { if ($LASTEXITCODE -ne 0) { throw "$what 실패 ($LASTEXITCODE)" } }
 # PDF 원문을 읽는 pdftotext 는 Git for Windows 에 들어 있다
-$env:PATH += ';C:\Program Files\Git\mingw64\bin'
+$env:PATH += [IO.Path]::PathSeparator + 'C:\Program Files\Git\mingw64\bin'
 Set-Location $Repo
 git fetch -q origin main; Must 'git fetch'
 git reset -q --hard origin/main; Must 'git reset'
-$work = Join-Path $env:TEMP ('bans-' + [guid]::NewGuid().ToString('N'))
+$work = Join-Path ([IO.Path]::GetTempPath()) ('bans-' + [guid]::NewGuid().ToString('N'))
 node bans/prepare.mjs $work
 if ($LASTEXITCODE -eq 10) { exit 0 }
 Must 'prepare'
