@@ -1,0 +1,49 @@
+name: bans
+
+# 금지 물품 목록을 매일 공식 원문과 맞춰 본다. AI 도 비밀 값도 안 쓰고, 공개 저장소라 비용이 없다.
+# 원문이 바뀐 날에만 이슈가 열린다 — 그때만 AI 가 읽는다 (bans/AI.md).
+on:
+  schedule:
+    - cron: '23 20 * * *' # 한국 시각 05:23
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+concurrency: bans
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # 바깥 글을 읽는 동안에는 쓰기 열쇠를 두지 않는다. 올리는 단계에서만 쓴다.
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: node bans/watch.mjs bans.json bans/state.json "$RUNNER_TEMP/todo.json"
+      - name: 목록 올리기
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh auth setup-git
+          git config user.name bans-watch && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add bans.json bans/state.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "금지 물품 목록 원문 대조" && git push -q
+          gh api -X POST "repos/$GH_REPO/pages/builds" >/dev/null || true
+      - name: 바뀐 것이 있으면 이슈 열기, 다 풀렸으면 닫기
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          n=$(gh issue list --label ban-change --state open --json number --jq '.[0].number // empty')
+          if [ "$(jq length "$RUNNER_TEMP/todo.json")" -eq 0 ]; then
+            if [ -n "$n" ] && [ "$(jq '.open | length' bans/state.json)" -eq 0 ]; then gh issue close "$n" --comment '바뀐 줄을 다 확인했어요.'; fi
+            exit 0
+          fi
+          gh label create ban-change --color FBCA04 2>/dev/null || true
+          { echo '공식 원문이 바뀌었거나 다시 읽을 때가 됐어요. 앱에는 옛 문구가 그대로 있고, 원문이 바뀐 줄에는 표시가 붙었어요.'; echo; echo '```json'; cat "$RUNNER_TEMP/todo.json"; echo; echo '```'; } > "$RUNNER_TEMP/body.md"
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file "$RUNNER_TEMP/body.md"; else gh issue create --title '금지 물품 원문 확인' --label ban-change --body-file "$RUNNER_TEMP/body.md"; fi
