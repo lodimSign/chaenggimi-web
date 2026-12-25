@@ -14,11 +14,6 @@
    "since": "2026-12-24",
    "told": false,
    "error": "HTTP 403"
-  },
-  "krshelf": {
-   "since": "2026-12-24",
-   "told": false,
-   "error": "UND_ERR_SOCKET"
   }
  },
  "lines": {
