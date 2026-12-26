@@ -14,6 +14,11 @@
    "since": "2026-12-24",
    "told": false,
    "error": "HTTP 403"
+  },
+  "movape": {
+   "since": "2026-12-26",
+   "told": false,
+   "error": "HTTP 405"
   }
  },
  "lines": {

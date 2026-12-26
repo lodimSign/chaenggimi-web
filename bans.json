@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "sources": {
   "icn": {
    "ko": "인천국제공항",
@@ -219,7 +219,7 @@
     "보조배터리"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -252,7 +252,7 @@
     "도검류"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -272,7 +272,7 @@
     "라이터"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -293,7 +293,7 @@
     "국내선"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -315,7 +315,7 @@
     "육포"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -337,7 +337,7 @@
     "벌금"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -365,7 +365,7 @@
     "Pseudoephedrine"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -385,7 +385,7 @@
     "リキッドの場合"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -405,7 +405,7 @@
     "打火机"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -426,7 +426,7 @@
     "充电宝"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -447,7 +447,7 @@
     "prohibited"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -467,7 +467,7 @@
     "印刷品"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -487,7 +487,7 @@
     "实名登记"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -509,7 +509,7 @@
     "alternative smoking product"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -529,7 +529,7 @@
     "cigarettes"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -556,7 +556,7 @@
     "stunning device"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -576,7 +576,7 @@
     "120,000"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -661,7 +661,7 @@
     "120,000"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -681,7 +681,7 @@
     "thuốc lá điện tử"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -701,7 +701,7 @@
     "cấp phép nhập khẩu"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -722,7 +722,7 @@
     "5.000 USD"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -743,7 +743,7 @@
     "imprisonment"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -766,7 +766,7 @@
     "1"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
@@ -786,7 +786,7 @@
     "USD"
    ],
    "status": "ok",
-   "checkedAt": "2026-12-25",
+   "checkedAt": "2026-12-26",
    "readAt": "2026-12-24"
   },
   {
