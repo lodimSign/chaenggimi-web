@@ -14,6 +14,31 @@
    "since": "2026-12-24",
    "told": false,
    "error": "HTTP 403"
+  },
+  "icn": {
+   "since": "2026-12-28",
+   "told": false,
+   "error": "ECONNRESET"
+  },
+  "krpb": {
+   "since": "2026-12-28",
+   "told": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "krnail": {
+   "since": "2026-12-28",
+   "told": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "krbag": {
+   "since": "2026-12-28",
+   "told": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "krshelf": {
+   "since": "2026-12-28",
+   "told": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT"
   }
  },
  "lines": {
