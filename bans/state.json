@@ -2,17 +2,17 @@
  "fails": {
   "phcash": {
    "since": "2026-12-24",
-   "told": false,
+   "told": true,
    "error": "HTTP 403"
   },
   "phmed": {
    "since": "2026-12-24",
-   "told": false,
+   "told": true,
    "error": "HTTP 403"
   },
   "phmeat": {
    "since": "2026-12-24",
-   "told": false,
+   "told": true,
    "error": "HTTP 403"
   }
  },
