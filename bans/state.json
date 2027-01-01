@@ -17,7 +17,7 @@
   }
  },
  "lines": {
-  "domestic.battery|icn": "03344902d222c4a4",
+  "domestic.battery|icn": "e6f537e3aa3a08ed",
   "domestic.knife|icn": "ac48234febe55352",
   "domestic.liquid|icn": "ce6f07efc9b4ceb1",
   "japan.meat|aqs": "66bd884df2238499",
@@ -33,5 +33,10 @@
   "thailand.cigarette|thcig": "1af9ac44f4eae343",
   "thailand.cash|thcash": "d08b771aebe074d4"
  },
- "open": {}
+ "open": {
+  "domestic.battery": {
+   "why": "lines-changed",
+   "since": "2027-01-01"
+  }
+ }
 }
